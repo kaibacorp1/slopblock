@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 15px;
+      width: 280px;
+    }
+
+    h3 {
+      margin-top: 0;
+      margin-bottom: 2px;
+      color: #0a3d91;
+    }
+
+    .tagline {
+      font-size: 11px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .status-btn {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 12px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+      color: white;
+    }
+
+    .running { background-color: #1db954; }
+    .paused { background-color: #d90429; }
+
+    label {
+      display: block;
+      margin: 6px 0;
+      cursor: pointer;
+    }
+
+    textarea {
+      width: 100%;
+      height: 60px;
+      margin-top: 5px;
+      font-size: 12px;
+    }
+
+    .section-title {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .note {
+      font-size: 11px;
+      color: gray;
+      margin-top: 6px;
+    }
+
+    .footer {
+      margin-top: 14px;
+      padding-top: 8px;
+      border-top: 1px solid #eee;
+      font-size: 10px;
+      color: #777;
+      text-align: center;
+      line-height: 1.4;
+    }
+
+    .footer a {
+      color: #0a3d91;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h3>Slop Block</h3>
+  <div class="tagline">
+    Simply designed to hide AI slop from your LinkedIn homepage.
+  </div>
+
+  <button id="statusButton" class="status-btn">RUNNING</button>
+
+  <div class="section-title">Mode</div>
+
+  <label>
+    <input type="radio" name="mode" value="low"> Low
+  </label>
+
+  <label>
+    <input type="radio" name="mode" value="medium"> Medium
+  </label>
+
+  <label>
+    <input type="radio" name="mode" value="high"> High
+  </label>
+
+  <div class="section-title">Special Rules</div>
+
+  <label>
+    <input type="checkbox" id="ignoreVerified">
+    Ignore Verified Profiles
+  </label>
+
+  <div class="section-title">Hide Custom Keywords</div>
+  <textarea id="customKeywords" placeholder="founder, evangelist"></textarea>
+
+  <div class="section-title">Trusted Profiles (never hide)</div>
+  <textarea id="whitelistNames" placeholder="John Smith, Eran May-Raz"></textarea>
+
+  <p class="note">
+    Separate entries with commas. Changes apply instantly.
+  </p>
+
+  <div class="footer">
+    2026 Rey Sandu Godakumbura.<br>
+    Powered by 
+    <a href="http://lifebeyondstars.com/" target="_blank">
+      lifebeyondstars.com
+    </a>
+    <br><br>
+
+    <a href="mailto:sandu.godakumbura@gmail.com?subject=Slop%20Block%20Issue%20Report&body=Describe%20the%20issue%20below:%0A%0AMode:%20%0AIgnore%20Verified:%20%0ALinkedIn%20URL:%20">
+      Report an Issue
+    </a>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
